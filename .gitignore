@@ -1,0 +1,20 @@
+# Everything at the top level is ignored unless it is listed here. This keeps
+# old checkpoints, datasets, uploads and personal documents out of the repository.
+/*
+!/.gitignore
+!/LICENSE
+!/README.md
+!/requirements.txt
+!/app.py
+!/train.py
+!/evaluate.py
+!/docs/
+!/frontend/
+!/stego/
+!/tests/
+!/weights/
+
+node_modules/
+__pycache__/
+*.pyc
+.env*

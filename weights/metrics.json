@@ -1,0 +1,169 @@
+{
+ "date": "2026-12-23",
+ "previous": {
+  "images": 512,
+  "bit_accuracy": 0.496,
+  "recovered": 0.0
+ },
+ "test": {
+  "images": 1000,
+  "bit_accuracy": 0.9999874999999999,
+  "recovered_first_try": 1.0,
+  "recovered": 1.0,
+  "refused": 0,
+  "psnr": 43.48174079404473,
+  "ssim": 0.9874154281020164,
+  "detector": {
+   "accuracy": 1.0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "auc": 1.0,
+   "tp": 1000,
+   "fn": 0,
+   "fp": 0,
+   "tn": 1000
+  },
+  "jpeg": {
+   "95": 0.219,
+   "75": 0.0
+  }
+ },
+ "photos": {
+  "images": 61,
+  "bit_accuracy": 0.9997438524590164,
+  "recovered_first_try": 1.0,
+  "recovered": 1.0,
+  "refused": 0,
+  "psnr": 44.65849187448263,
+  "ssim": 0.9818441007958084,
+  "detector": {
+   "accuracy": 1.0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "auc": 1.0,
+   "tp": 61,
+   "fn": 0,
+   "fp": 0,
+   "tn": 61
+  },
+  "jpeg": {
+   "95": 0.9508196721311475,
+   "75": 0.7377049180327869
+  }
+ },
+ "parameters": {
+  "encoder": 2046236,
+  "decoder": 2405064,
+  "detector": 509217
+ },
+ "training": [
+  {
+   "step": 500,
+   "bit_accuracy": 0.9806152507662773,
+   "recovered": 0.89453125,
+   "psnr": 24.05895233154297
+  },
+  {
+   "step": 1000,
+   "bit_accuracy": 0.993328869342804,
+   "recovered": 1.0,
+   "psnr": 35.462331771850586
+  },
+  {
+   "step": 1500,
+   "bit_accuracy": 0.9968933239579201,
+   "recovered": 1.0,
+   "psnr": 41.12753391265869
+  },
+  {
+   "step": 2000,
+   "bit_accuracy": 0.9976013265550137,
+   "recovered": 1.0,
+   "psnr": 42.61860370635986
+  },
+  {
+   "step": 2500,
+   "bit_accuracy": 0.9981384351849556,
+   "recovered": 1.0,
+   "psnr": 43.180437088012695
+  },
+  {
+   "step": 3000,
+   "bit_accuracy": 0.999108899384737,
+   "recovered": 1.0,
+   "psnr": 43.15192222595215
+  },
+  {
+   "step": 3500,
+   "bit_accuracy": 0.9991577304899693,
+   "recovered": 1.0,
+   "psnr": 43.26669216156006
+  },
+  {
+   "step": 4000,
+   "bit_accuracy": 0.9994751065969467,
+   "recovered": 1.0,
+   "psnr": 42.81355381011963
+  },
+  {
+   "step": 4500,
+   "bit_accuracy": 0.9991272054612637,
+   "recovered": 1.0,
+   "psnr": 42.17696666717529
+  },
+  {
+   "step": 5000,
+   "bit_accuracy": 0.9997375681996346,
+   "recovered": 1.0,
+   "psnr": 43.11196804046631
+  },
+  {
+   "step": 5500,
+   "bit_accuracy": 0.9998901449143887,
+   "recovered": 1.0,
+   "psnr": 43.282952308654785
+  },
+  {
+   "step": 6000,
+   "bit_accuracy": 0.9998291097581387,
+   "recovered": 1.0,
+   "psnr": 43.353047370910645
+  },
+  {
+   "step": 6500,
+   "bit_accuracy": 0.9999572783708572,
+   "recovered": 1.0,
+   "psnr": 43.081231117248535
+  },
+  {
+   "step": 7000,
+   "bit_accuracy": 0.9999816901981831,
+   "recovered": 1.0,
+   "psnr": 43.16983699798584
+  },
+  {
+   "step": 7500,
+   "bit_accuracy": 0.9999877959489822,
+   "recovered": 1.0,
+   "psnr": 43.25523853302002
+  },
+  {
+   "step": 8000,
+   "bit_accuracy": 0.9999938979744911,
+   "recovered": 1.0,
+   "psnr": 43.38459014892578
+  },
+  {
+   "step": 8500,
+   "bit_accuracy": 0.9999938979744911,
+   "recovered": 1.0,
+   "psnr": 43.276100158691406
+  },
+  {
+   "step": 9000,
+   "bit_accuracy": 0.9999938979744911,
+   "recovered": 1.0,
+   "psnr": 43.23155879974365
+  }
+ ]
+}
